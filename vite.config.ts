@@ -38,8 +38,6 @@ const localBindingConfig = {
         },
       ]
     : [],
-  // 카톡 미리보기 카드용 사진(app/api/og)을 만들 때 쓰는 Cloudflare 이미지 기능. 무료로 한 달 5,000장까지.
-  images: { binding: "IMAGES" },
 };
 
 export default defineConfig(async ({ command }) => {
